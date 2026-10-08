@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>STRANGER THINGS</h1>
+        <ul>
+            <li><a href="index.html">Accueil</a></li>
+            <li><a href="page1.html">Personnages</a></li>
+            <li><a href="page2.html">Saisons et épisodes</a></li>
+            <li><a href="page3.html">L’univers de Stranger Things</a></li>
+            <li><a href="page4.html">Quiz</a></li>
+        </ul>
+    </header>
+    <main>
+        <section class="presentation">
+            <h2>Quiz Stranger Things</h2>
+            <p>Réponds aux 10 questions et clique sur le bouton pour voir ton score.</p>
+        </section>
+        <section>
+            <div class="question">
+                <p>Question 1 : Dans quelle ville se passe la série ?</p>
+                <input type="radio" name="question1" value="faux"> Hawkinsville
+                <br>
+                <input type="radio" name="question1" id="bonne1" value="bonne"> Hawkins
+                <br>
+                <input type="radio" name="question1" value="faux"> Hawkins City
+            </div>
+            <div class="question">
+                <p>Question 2 : Comment s’appelle la fille avec des pouvoirs ?</p>
+                <input type="radio" name="question2" value="faux"> Douze
+                <br>
+                <input type="radio" name="question2" value="faux"> Dix
+                <br>
+                <input type="radio" name="question2" id="bonne2" value="bonne"> Onze
+            </div>
+            <div class="question">
+                <p>Question 3 : Qui disparaît dans la saison 1 ?</p>
+                <input type="radio" name="question3" id="bonne3" value="bonne"> Will Byers
+                <br>
+                <input type="radio" name="question3" value="faux"> Mike Wheeler
+                <br>
+                <input type="radio" name="question3" value="faux"> Dustin Henderson
+            </div>
+            <div class="question">
+                <p>Question 4 : Comment s’appelle le monde parallèle ?</p>
+                <input type="radio" name="question4" value="faux"> Le Monde à l’Endroit
+                <br>
+                <input type="radio" name="question4" id="bonne4" value="bonne"> Le Monde à l’Envers
+                <br>
+                <input type="radio" name="question4" value="faux"> Le Monde Noir
+            </div>
+            <div class="question">
+                <p>Question 5 : Quel est le monstre de la saison 1 ?</p>
+                <input type="radio" name="question5" value="faux"> Vecna
+                <br>
+                <input type="radio" name="question5" value="faux"> Le Flagelleur Mental
+                <br>
+                <input type="radio" name="question5" id="bonne5" value="bonne"> Le Demogorgon
+            </div>
+            <div class="question">
+                <p>Question 6 : Qui a créé la série ?</p>
+                <input type="radio" name="question6" id="bonne6" value="bonne"> Les frères Duffer
+                <br>
+                <input type="radio" name="question6" value="faux"> Les frères Dupont
+                <br>
+                <input type="radio" name="question6" value="faux"> Les frères Martin
+            </div>
+            <div class="question">
+                <p>Question 7 : Sur quelle plateforme passe la série ?</p>
+                <input type="radio" name="question7" value="faux"> Disney Plus
+                <br>
+                <input type="radio" name="question7" id="bonne7" value="bonne"> Netflix
+                <br>
+                <input type="radio" name="question7" value="faux"> Amazon Prime
+            </div>
+            <div class="question">
+                <p>Question 8 : En quelle année est sortie la saison 1 ?</p>
+                <input type="radio" name="question8" value="faux"> 2019
+                <br>
+                <input type="radio" name="question8" value="faux"> 2022
+                <br>
+                <input type="radio" name="question8" id="bonne8" value="bonne"> 2016
+            </div>
+            <div class="question">
+                <p>Question 9 : Qui est le shérif de Hawkins ?</p>
+                <input type="radio" name="question9" id="bonne9" value="bonne"> Jim Hopper
+                <br>
+                <input type="radio" name="question9" value="faux"> Jim Miller
+                <br>
+                <input type="radio" name="question9" value="faux"> Jim Wheeler
+            </div>
+            <div class="question">
+                <p>Question 10 : Qui est le méchant principal de la saison 4 ?</p>
+                <input type="radio" name="question10" value="faux"> Le Demogorgon
+                <br>
+                <input type="radio" name="question10" id="bonne10" value="bonne"> Vecna
+                <br>
+                <input type="radio" name="question10" value="faux"> Le Docteur Brenner
+            </div>
+            <br>
+            <button class="bouton" onclick="calculerScore()">Voir mon score</button>
+            <p id="resultat"></p>
+        </section>
+        <section>
+            <h2>Pour en savoir plus</h2>
+            <a class="bouton" href="https://fr.wikipedia.org/wiki/Stranger_Things">Voir la page Wikipédia</a>
+        </section>
+    </main>
+    <footer>
+        <p>Chahine Dahabi 2026</p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
